@@ -1,0 +1,47 @@
+/*Strings
+1. Count Frequency of Characters
+Question
+
+Count occurrences of each character in a string.
+
+Input
+banana
+Output
+b=1
+a=3
+n=2
+Test Cases
+Input	Output
+banana	b1 a3 n2
+hello	h1 e1 l2 o1
+aaaa	a4
+*/
+
+import java.util.*;
+
+public class Main{
+    public static void main(String[] args){
+        Scanner input = new Scanner(System.in);
+        String str = input.nextLine();
+        
+        freq(str);
+    }
+    
+    private static void freq(String str){
+        HashMap<Character, Integer> map = new HashMap<>();
+        
+        for(int i = 0 ; i < str.length();i++){
+            char ch = str.charAt(i);
+            if(map.containsKey(ch)){
+                map.put(ch , map.get(ch) + 1);
+            }
+            else{
+                map.put(ch , 1);
+            }
+        }
+        
+        for(char ch : map.keySet()){
+            System.out.println(ch + " " + map.get(ch));
+        }
+    }
+}

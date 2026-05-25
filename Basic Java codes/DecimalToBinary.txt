@@ -1,0 +1,30 @@
+/******************************************************************************
+
+
+
+
+38. Decimal to Binary
+Input
+10
+Output
+1010
+
+*******************************************************************************/
+
+import java.util.Scanner;
+
+public class Main{
+    public static void main(String[] args){
+        Scanner input = new Scanner(System.in);
+        int n = input.nextInt();
+        StringBuilder binary = new StringBuilder();
+        
+        while(n > 0){
+            int rem = n % 2;
+            binary.append(rem);
+            n /= 2;
+        }
+        System.out.print(binary.reverse().toString());
+                
+            }
+        }

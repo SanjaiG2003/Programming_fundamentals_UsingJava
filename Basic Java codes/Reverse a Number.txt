@@ -1,0 +1,26 @@
+/* 
+12. Reverse a Number
+Input
+1234
+Output
+4321
+*/
+
+import java.util.*;
+
+public class Main{
+    public static void main(String[] args){
+        
+        Scanner input = new Scanner(System.in);
+        int n = input.nextInt();
+        int rev = 0;
+        
+        while(n > 0){
+            int digit = n % 10;
+            rev = (rev * 10) + digit;
+            n /= 10;
+            
+        }
+        System.out.println(rev);
+    }
+}

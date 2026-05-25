@@ -1,0 +1,29 @@
+/******************************************************************************
+
+
+
+
+37. Check Leap Year
+Input
+2024
+Output
+Leap Year
+
+*******************************************************************************/
+
+import java.util.Scanner;
+
+public class Main{
+    public static void main(String[] args){
+        Scanner input = new Scanner(System.in);
+        int n = input.nextInt();
+        
+        if((n % 4 == 0 && n % 100 != 0 ) || (n % 400 == 0)){
+            System.out.print( n + " Is a leap year");
+        }
+        else{
+            System.out.print("Not a leap year");
+        }
+                
+            }
+        }

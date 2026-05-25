@@ -1,0 +1,26 @@
+/******************************************************************************
+
+
+
+
+36. Count Words in Sentence
+Input
+Java is fun
+Output
+3
+
+
+*******************************************************************************/
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner input = new Scanner(System.in);
+        String str = input.nextLine().trim();
+        
+        String[] res = str.split("\\s+");
+        int n = res.length;
+        System.out.print(n);
+        
+       
+    }
+}

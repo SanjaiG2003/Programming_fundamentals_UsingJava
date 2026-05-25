@@ -1,0 +1,48 @@
+/******************************************************************************
+
+
+17. Strong Number
+Question
+
+A number whose sum of factorials of digits equals itself.
+
+Input
+145
+Output
+Strong Number
+
+145=1!+4!+5!
+
+
+*******************************************************************************/
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+       Scanner input = new Scanner(System.in);
+       int n = input.nextInt();
+       
+       int temp = n;
+       int sum = 0;
+       
+       
+       while(temp > 0){
+           int digit = temp % 10;
+           int fact = 1;
+           for(int i = 1 ; i <= digit;i++){
+               fact *= i; 
+           }
+           sum += fact;
+           temp /= 10;
+       }
+       
+       if(n == sum){
+           System.out.print("Strong number ");
+       }
+       else{
+           System.out.println("not a strong Number");
+       }
+     
+      
+	}
+}

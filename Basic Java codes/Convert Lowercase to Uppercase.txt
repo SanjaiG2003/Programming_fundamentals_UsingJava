@@ -1,0 +1,29 @@
+/*6. Convert Lowercase to Uppercase
+Input
+hello
+Output
+HELLO
+*/
+
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner input = new Scanner(System.in);
+        String io = input.nextLine(); // We can just use.toUpperCase();
+        String res = convert(io);
+        System.out.println(res);
+    }
+    
+    private static String convert(String io){
+        StringBuilder sb = new StringBuilder();
+        for(int i = 0 ; i < io.length();i++){
+            char ch = io.charAt(i);
+            if(ch >= 'a' && ch <= 'z'){
+                ch = (char)(ch - 32);
+                sb.append(ch);
+            }
+            
+        }
+        return sb.toString();
+    }
+}

@@ -1,0 +1,25 @@
+/******************************************************************************
+14. Swap Two Numbers
+Input
+10 20
+Output
+20 10
+
+*******************************************************************************/
+import java.util.Scanner;
+public class Main
+{
+	public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.print("Enter value of a :");
+        int a = input.nextInt();
+        System.out.print("Enter value of b :");
+        int b = input.nextInt();
+        
+        int temp = a;
+        a = b;
+        b = temp;
+        
+        System.out.print("a = " + a + " " +"b = " + b);
+	}
+}

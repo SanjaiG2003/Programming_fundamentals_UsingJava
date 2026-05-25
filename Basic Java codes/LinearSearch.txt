@@ -1,0 +1,39 @@
+/******************************************************************************
+
+
+
+24. Linear Search
+Input
+1 2 3 4
+Find: 3
+Output
+Found
+
+*******************************************************************************/
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+       Scanner input = new Scanner(System.in);
+       int size = input.nextInt();
+       
+       int[] arr = new int[size];
+       for(int i = 0;i< size;i++){
+           arr[i] = input.nextInt();
+       }
+       
+       int target = input.nextInt();
+       String result = res(arr , target);
+       System.out.print(result);
+       
+	}
+	
+	private static String res(int[] arr , int target){
+	   for(int i = 0 ; i < arr.length;i++){
+	       if(arr[i] == target){
+	           return "FOUND";
+	       }
+	   }
+	   return "NOT FOUND || -1";
+	   
+	}
+}

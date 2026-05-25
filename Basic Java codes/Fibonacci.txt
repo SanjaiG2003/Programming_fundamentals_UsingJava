@@ -1,0 +1,32 @@
+/*
+9. Fibonacci Series
+Question
+
+Print first N Fibonacci numbers.
+
+Input
+5
+Output
+0 1 1 2 3
+Test Cases
+Input	Output
+3	0 1 1
+7	0 1 1 2 3 5 8
+*/
+
+import java.util.*;
+
+public class Main{
+    public static void main(String[] args){
+        Scanner input = new Scanner(System.in);
+        int n = input.nextInt();
+        int a = 0 , b = 1;
+        for(int i = 0 ; i <n;i++){
+            System.out.print( a + " ");
+            int c = a + b ;
+            a = b;
+            b = c;
+        }
+        
+    }
+}
